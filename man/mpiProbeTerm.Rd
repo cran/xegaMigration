@@ -24,11 +24,12 @@ Expects \code{lF$RmpiFNS} elements bound to \code{Rmpi} functions
          \code{mpi.iprobe()}, \code{mpi.any.source()}, and \code{mpi.recv.Robj()}.
 }
 \seealso{
-Other MPI communication: 
-\code{\link{mpiReceiveGenes}()},
-\code{\link{mpiReceiveGenesBlocking}()},
-\code{\link{mpiReceiveResult}()},
-\code{\link{mpiSendGenes}()},
-\code{\link{mpiSendResults}()}
+Other MPI communication:
+\code{\link[=mpiCleanup]{mpiCleanup()}},
+\code{\link[=mpiReceiveGenes]{mpiReceiveGenes()}},
+\code{\link[=mpiReceiveGenesBlocking]{mpiReceiveGenesBlocking()}},
+\code{\link[=mpiReceiveResult]{mpiReceiveResult()}},
+\code{\link[=mpiSendGenes]{mpiSendGenes()}},
+\code{\link[=mpiSendResults]{mpiSendResults()}}
 }
 \concept{MPI communication}

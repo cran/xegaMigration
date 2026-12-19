@@ -34,7 +34,7 @@ cat("TODO\n")
 
 }
 \seealso{
-Other Reporting: 
-\code{\link{xegaShowMigrationReport}()}
+Other Reporting:
+\code{\link[=xegaShowMigrationReport]{xegaShowMigrationReport()}}
 }
 \concept{Reporting}

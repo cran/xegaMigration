@@ -49,7 +49,7 @@ r<-list(); r[[1]]<-msg1; r[[2]]<-msg2
 xegaShowMigrationReport(r)
 }
 \seealso{
-Other Reporting: 
-\code{\link{xegaMigrationReport}()}
+Other Reporting:
+\code{\link[=xegaMigrationReport]{xegaMigrationReport()}}
 }
 \concept{Reporting}

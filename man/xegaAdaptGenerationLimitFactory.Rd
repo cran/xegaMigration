@@ -24,12 +24,12 @@ xegaAdaptGenerationLimitFactory(method="Slowest")
 
 }
 \seealso{
-Other Configuration: 
-\code{\link{xegaBroadcastTermFactory}()},
-\code{\link{xegaCollectFactory}()},
-\code{\link{xegaCommunicationTopologyFactory}()},
-\code{\link{xegaProbeTermFactory}()},
-\code{\link{xegaReceiveFactory}()},
-\code{\link{xegaSendFactory}()}
+Other Configuration:
+\code{\link[=xegaBroadcastTermFactory]{xegaBroadcastTermFactory()}},
+\code{\link[=xegaCollectFactory]{xegaCollectFactory()}},
+\code{\link[=xegaCommunicationTopologyFactory]{xegaCommunicationTopologyFactory()}},
+\code{\link[=xegaProbeTermFactory]{xegaProbeTermFactory()}},
+\code{\link[=xegaReceiveFactory]{xegaReceiveFactory()}},
+\code{\link[=xegaSendFactory]{xegaSendFactory()}}
 }
 \concept{Configuration}

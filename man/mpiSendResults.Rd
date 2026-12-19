@@ -24,11 +24,12 @@ Expects \code{Rmpi::mpi.send.Robj} bound to
            The MPI message must be tagged with $8$.
 }
 \seealso{
-Other MPI communication: 
-\code{\link{mpiProbeTerm}()},
-\code{\link{mpiReceiveGenes}()},
-\code{\link{mpiReceiveGenesBlocking}()},
-\code{\link{mpiReceiveResult}()},
-\code{\link{mpiSendGenes}()}
+Other MPI communication:
+\code{\link[=mpiCleanup]{mpiCleanup()}},
+\code{\link[=mpiProbeTerm]{mpiProbeTerm()}},
+\code{\link[=mpiReceiveGenes]{mpiReceiveGenes()}},
+\code{\link[=mpiReceiveGenesBlocking]{mpiReceiveGenesBlocking()}},
+\code{\link[=mpiReceiveResult]{mpiReceiveResult()}},
+\code{\link[=mpiSendGenes]{mpiSendGenes()}}
 }
 \concept{MPI communication}

@@ -36,12 +36,12 @@ xegaCommunicationTopologyFactory(method="random")
 
 }
 \seealso{
-Other Configuration: 
-\code{\link{xegaAdaptGenerationLimitFactory}()},
-\code{\link{xegaBroadcastTermFactory}()},
-\code{\link{xegaCollectFactory}()},
-\code{\link{xegaProbeTermFactory}()},
-\code{\link{xegaReceiveFactory}()},
-\code{\link{xegaSendFactory}()}
+Other Configuration:
+\code{\link[=xegaAdaptGenerationLimitFactory]{xegaAdaptGenerationLimitFactory()}},
+\code{\link[=xegaBroadcastTermFactory]{xegaBroadcastTermFactory()}},
+\code{\link[=xegaCollectFactory]{xegaCollectFactory()}},
+\code{\link[=xegaProbeTermFactory]{xegaProbeTermFactory()}},
+\code{\link[=xegaReceiveFactory]{xegaReceiveFactory()}},
+\code{\link[=xegaSendFactory]{xegaSendFactory()}}
 }
 \concept{Configuration}

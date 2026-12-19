@@ -19,11 +19,12 @@ Multiple MPI messages are received, if they exist
              and message receive: Rmpi::mpi.recv.Robj().
 }
 \seealso{
-Other MPI communication: 
-\code{\link{mpiProbeTerm}()},
-\code{\link{mpiReceiveGenesBlocking}()},
-\code{\link{mpiReceiveResult}()},
-\code{\link{mpiSendGenes}()},
-\code{\link{mpiSendResults}()}
+Other MPI communication:
+\code{\link[=mpiCleanup]{mpiCleanup()}},
+\code{\link[=mpiProbeTerm]{mpiProbeTerm()}},
+\code{\link[=mpiReceiveGenesBlocking]{mpiReceiveGenesBlocking()}},
+\code{\link[=mpiReceiveResult]{mpiReceiveResult()}},
+\code{\link[=mpiSendGenes]{mpiSendGenes()}},
+\code{\link[=mpiSendResults]{mpiSendResults()}}
 }
 \concept{MPI communication}

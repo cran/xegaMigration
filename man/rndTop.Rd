@@ -32,11 +32,11 @@ rndTop(lF)
 
 }
 \seealso{
-Other Communication Topology: 
-\code{\link{gPetersenTop}()},
-\code{\link{ring2Top}()},
-\code{\link{ringTop}()},
-\code{\link{torus2DTop}()},
-\code{\link{torus3DTop}()}
+Other Communication Topology:
+\code{\link[=gPetersenTop]{gPetersenTop()}},
+\code{\link[=ring2Top]{ring2Top()}},
+\code{\link[=ringTop]{ringTop()}},
+\code{\link[=torus2DTop]{torus2DTop()}},
+\code{\link[=torus3DTop]{torus3DTop()}}
 }
 \concept{Communication Topology}

@@ -10,17 +10,18 @@ mpiReceiveResult(lF)
 \item{lF}{Local function configuration.}
 }
 \value{
-A result object or an empty list.
+0
 }
 \description{
 A result object (\code{tag=8}) is received, if one exists.
 }
 \seealso{
-Other MPI communication: 
-\code{\link{mpiProbeTerm}()},
-\code{\link{mpiReceiveGenes}()},
-\code{\link{mpiReceiveGenesBlocking}()},
-\code{\link{mpiSendGenes}()},
-\code{\link{mpiSendResults}()}
+Other MPI communication:
+\code{\link[=mpiCleanup]{mpiCleanup()}},
+\code{\link[=mpiProbeTerm]{mpiProbeTerm()}},
+\code{\link[=mpiReceiveGenes]{mpiReceiveGenes()}},
+\code{\link[=mpiReceiveGenesBlocking]{mpiReceiveGenesBlocking()}},
+\code{\link[=mpiSendGenes]{mpiSendGenes()}},
+\code{\link[=mpiSendResults]{mpiSendResults()}}
 }
 \concept{MPI communication}

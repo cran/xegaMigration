@@ -85,9 +85,9 @@ the function factory \code{NewLFxegaMigrate} returns a local function list
 with some of the local functions used in configuring \code{xega::xegaRun()}.
 }
 \seealso{
-Other Migration: 
-\code{\link{adaptId}()},
-\code{\link{adaptSlowest}()},
-\code{\link{xegaMigrate}()}
+Other Migration:
+\code{\link[=adaptId]{adaptId()}},
+\code{\link[=adaptSlowest]{adaptSlowest()}},
+\code{\link[=xegaMigrate]{xegaMigrate()}}
 }
 \concept{Migration}

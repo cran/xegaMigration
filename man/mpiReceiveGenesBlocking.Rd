@@ -19,11 +19,12 @@ Blocking means barrier synchronization.
              and message receive: mpi.recv.Robj().
 }
 \seealso{
-Other MPI communication: 
-\code{\link{mpiProbeTerm}()},
-\code{\link{mpiReceiveGenes}()},
-\code{\link{mpiReceiveResult}()},
-\code{\link{mpiSendGenes}()},
-\code{\link{mpiSendResults}()}
+Other MPI communication:
+\code{\link[=mpiCleanup]{mpiCleanup()}},
+\code{\link[=mpiProbeTerm]{mpiProbeTerm()}},
+\code{\link[=mpiReceiveGenes]{mpiReceiveGenes()}},
+\code{\link[=mpiReceiveResult]{mpiReceiveResult()}},
+\code{\link[=mpiSendGenes]{mpiSendGenes()}},
+\code{\link[=mpiSendResults]{mpiSendResults()}}
 }
 \concept{MPI communication}

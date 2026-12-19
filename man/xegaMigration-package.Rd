@@ -244,6 +244,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Andreas Geyer-Schulz \email{Andreas.Geyer-Schulz@kit.edu} (\href{https://orcid.org/0009-0000-5237-3579}{ORCID})
   \item Seyedmostafa Zamanishandiz \email{mostafa-shandiz@partner.kit.edu} (\href{https://orcid.org/0009-0000-3324-4739}{ORCID})
 }
 

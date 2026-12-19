@@ -70,9 +70,9 @@ cat("Mean before:", mean(p2fit), "after migration:", mean(p3fit), "\n")
 
 }
 \seealso{
-Other Migration: 
-\code{\link{NewLFxegaMigrate}()},
-\code{\link{adaptId}()},
-\code{\link{adaptSlowest}()}
+Other Migration:
+\code{\link[=NewLFxegaMigrate]{NewLFxegaMigrate()}},
+\code{\link[=adaptId]{adaptId()}},
+\code{\link[=adaptSlowest]{adaptSlowest()}}
 }
 \concept{Migration}

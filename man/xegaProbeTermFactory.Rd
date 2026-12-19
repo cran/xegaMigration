@@ -24,12 +24,12 @@ xegaProbeTermFactory(method="rds")
 
 }
 \seealso{
-Other Configuration: 
-\code{\link{xegaAdaptGenerationLimitFactory}()},
-\code{\link{xegaBroadcastTermFactory}()},
-\code{\link{xegaCollectFactory}()},
-\code{\link{xegaCommunicationTopologyFactory}()},
-\code{\link{xegaReceiveFactory}()},
-\code{\link{xegaSendFactory}()}
+Other Configuration:
+\code{\link[=xegaAdaptGenerationLimitFactory]{xegaAdaptGenerationLimitFactory()}},
+\code{\link[=xegaBroadcastTermFactory]{xegaBroadcastTermFactory()}},
+\code{\link[=xegaCollectFactory]{xegaCollectFactory()}},
+\code{\link[=xegaCommunicationTopologyFactory]{xegaCommunicationTopologyFactory()}},
+\code{\link[=xegaReceiveFactory]{xegaReceiveFactory()}},
+\code{\link[=xegaSendFactory]{xegaSendFactory()}}
 }
 \concept{Configuration}

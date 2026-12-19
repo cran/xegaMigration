@@ -62,11 +62,11 @@ Watkins, M. E. (1969). A theorem on Tait colorings with an
   (ISBN:978-0521435949)
 }
 \seealso{
-Other Communication Topology: 
-\code{\link{ring2Top}()},
-\code{\link{ringTop}()},
-\code{\link{rndTop}()},
-\code{\link{torus2DTop}()},
-\code{\link{torus3DTop}()}
+Other Communication Topology:
+\code{\link[=ring2Top]{ring2Top()}},
+\code{\link[=ringTop]{ringTop()}},
+\code{\link[=rndTop]{rndTop()}},
+\code{\link[=torus2DTop]{torus2DTop()}},
+\code{\link[=torus3DTop]{torus3DTop()}}
 }
 \concept{Communication Topology}

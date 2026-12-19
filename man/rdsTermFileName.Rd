@@ -22,14 +22,14 @@ rdsTermFileName(3)
 
 }
 \seealso{
-Other rds communication: 
-\code{\link{rdsBarrier}()},
-\code{\link{rdsBarrierFileName}()},
-\code{\link{rdsBroadcastTerm}()},
-\code{\link{rdsFileName}()},
-\code{\link{rdsProbeTerm}()},
-\code{\link{rdsReceiveGenes}()},
-\code{\link{rdsReceiveGenesBlocking}()},
-\code{\link{rdsSendGenes}()}
+Other rds communication:
+\code{\link[=rdsBarrier]{rdsBarrier()}},
+\code{\link[=rdsBarrierFileName]{rdsBarrierFileName()}},
+\code{\link[=rdsBroadcastTerm]{rdsBroadcastTerm()}},
+\code{\link[=rdsFileName]{rdsFileName()}},
+\code{\link[=rdsProbeTerm]{rdsProbeTerm()}},
+\code{\link[=rdsReceiveGenes]{rdsReceiveGenes()}},
+\code{\link[=rdsReceiveGenesBlocking]{rdsReceiveGenesBlocking()}},
+\code{\link[=rdsSendGenes]{rdsSendGenes()}}
 }
 \concept{rds communication}

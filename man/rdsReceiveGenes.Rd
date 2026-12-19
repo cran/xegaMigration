@@ -31,14 +31,14 @@ lF$pid<-function()  {4}
 rdsReceiveGenes(lF)
 }
 \seealso{
-Other rds communication: 
-\code{\link{rdsBarrier}()},
-\code{\link{rdsBarrierFileName}()},
-\code{\link{rdsBroadcastTerm}()},
-\code{\link{rdsFileName}()},
-\code{\link{rdsProbeTerm}()},
-\code{\link{rdsReceiveGenesBlocking}()},
-\code{\link{rdsSendGenes}()},
-\code{\link{rdsTermFileName}()}
+Other rds communication:
+\code{\link[=rdsBarrier]{rdsBarrier()}},
+\code{\link[=rdsBarrierFileName]{rdsBarrierFileName()}},
+\code{\link[=rdsBroadcastTerm]{rdsBroadcastTerm()}},
+\code{\link[=rdsFileName]{rdsFileName()}},
+\code{\link[=rdsProbeTerm]{rdsProbeTerm()}},
+\code{\link[=rdsReceiveGenesBlocking]{rdsReceiveGenesBlocking()}},
+\code{\link[=rdsSendGenes]{rdsSendGenes()}},
+\code{\link[=rdsTermFileName]{rdsTermFileName()}}
 }
 \concept{rds communication}

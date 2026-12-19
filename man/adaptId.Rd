@@ -24,9 +24,9 @@ adaptId(lF)
 
 }
 \seealso{
-Other Migration: 
-\code{\link{NewLFxegaMigrate}()},
-\code{\link{adaptSlowest}()},
-\code{\link{xegaMigrate}()}
+Other Migration:
+\code{\link[=NewLFxegaMigrate]{NewLFxegaMigrate()}},
+\code{\link[=adaptSlowest]{adaptSlowest()}},
+\code{\link[=xegaMigrate]{xegaMigrate()}}
 }
 \concept{Migration}
